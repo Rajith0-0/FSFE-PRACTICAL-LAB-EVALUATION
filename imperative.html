@@ -1,0 +1,27 @@
+<html>
+    <head>
+        
+    </head> 
+    <body>
+        <h1> Counter Application</h1>
+        <h2 id="result">0</h2>
+        <button onclick="increment()">Increment</button>
+        <button onclick="decrement()">Decrement</button>
+        <button onclick="reset()">Reset</button>
+        <script>
+            let count = 0;
+            function increment() {
+                count++;
+                document.getElementById("result").innerText = count;
+            }
+            function decrement() {
+                count--;
+                document.getElementById("result").innerText = count;
+            } 
+            function reset() {
+                count = 0;
+                document.getElementById("result").innerText = count;
+            }
+        </script>
+    </body>
+</html>
